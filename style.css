@@ -138,8 +138,7 @@ h1 em { color: var(--gold); font-style: italic; }
 }
 .stat-item:last-child { border-bottom: none; }
 .stat-num {
-  font-family: var(--serif); font-size: 2.2rem;
-  color: var(--gold); line-height: 1; margin-bottom: 6px;
+  display: none;
 }
 .stat-desc { font-size: 0.78rem; color: var(--muted); line-height: 1.4; }
 
