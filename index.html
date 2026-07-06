@@ -5,12 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Jean D'Amour Maniragaba</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- NAV -->
 <nav id="navbar">
   <a href="#hero" class="nav-logo">JDM<span>.</span></a>
   <ul class="nav-links">
@@ -20,26 +19,48 @@
     <li><a href="#leadership">Leadership</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
+  <button class="nav-mobile-btn" id="mobileBtn" aria-label="Menu">&#9776;</button>
 </nav>
 
-<!-- HERO -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" class="mobile-link">About</a>
+  <a href="#experience" class="mobile-link">Experience</a>
+  <a href="#projects" class="mobile-link">Projects</a>
+  <a href="#leadership" class="mobile-link">Leadership</a>
+  <a href="#contact" class="mobile-link">Contact</a>
+</div>
+
 <section id="hero">
   <canvas id="hero-canvas"></canvas>
   <div class="hero-inner">
-    <div class="hero-content">
-      <div class="hero-eyebrow">Cornell University · CS & Economics · Class of 2028</div>
-      <h1>Jean D'Amour<br><span class="accent">Maniragaba.</span></h1>
-      <p class="hero-sub">
-        Full-stack engineer from <strong>Rwanda</strong> — building fintech serving
-        <strong>20,000+ locations across 6 countries</strong>, precision agriculture
-        platforms, and healthcare systems as CTO.
-      </p>
+    <div class="hero-top reveal">
+      <div class="hero-eyebrow">Cornell University &nbsp;·&nbsp; Data Science &amp; Economics &nbsp;·&nbsp; Class of 2028</div>
+      <h1>Jean D'Amour<br><em>Maniragaba.</em></h1>
+      <p class="hero-sub">Passionate about turning complex data into <strong>actionable, impactful insights</strong> — from statistical modeling and analytics pipelines to AI-driven solutions that help organizations make better decisions.</p>
       <div class="hero-cta">
         <a href="#projects" class="btn-primary">View My Work</a>
         <a href="#contact" class="btn-ghost">Get In Touch</a>
       </div>
     </div>
-    <div class="hero-photo-wrap">
+    <div class="hero-stats reveal">
+      <div class="stat-item">
+        <div class="stat-num" data-target="20000" data-suffix="K+">0</div>
+        <div class="stat-desc">Agent locations reached via Equity Bank Rwanda across East Africa</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-target="6" data-suffix="">0</div>
+        <div class="stat-desc">East African countries served with financial inclusion technology</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-target="373" data-suffix="" data-gpa="true">0</div>
+        <div class="stat-desc">GPA at Cornell — Data Science & Economics</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-target="100" data-suffix="+">0</div>
+        <div class="stat-desc">Students taught programming and robotics in Rwanda</div>
+      </div>
+    </div>
+    <div class="hero-photo-wrap reveal">
       <img src="assets/headshot.jpg" alt="Jean D'Amour Maniragaba" class="hero-photo">
     </div>
   </div>
@@ -48,58 +69,76 @@
   </div>
 </section>
 
-<!-- ABOUT -->
 <section id="about">
   <div class="max-w">
     <div class="section-label">About</div>
     <div class="about-grid reveal">
       <div class="about-text">
-        <h2>Engineer. Founder.<br>Builder across borders.</h2>
-        <p>I'm Jean — a CS & Economics student at Cornell from Kigali, Rwanda. I write code that ships to real users across East Africa and the United States.</p>
-        <p>My work spans full-stack web and mobile development, geospatial data engineering, and product infrastructure. I care about building things that actually solve problems — whether that's a hospital system reducing patient wait times in Rwanda or financial software reaching millions across 6 countries.</p>
-        <p>Before Cornell, I founded <strong>Computer Skills Clinics</strong> in Kigali — teaching 100+ students Python, robotics, and ICT.</p>
+        <h2>Analyst. Engineer.<br>Builder across borders.</h2>
+        <p>I'm Jean — a Data Science and Economics student at Cornell. I work at the intersection of rigorous quantitative analysis, software engineering, and applied AI — translating data into decisions that drive real impact.</p>
+        <p>My work spans SQL analytics pipelines, statistical modeling across 200K+ macroeconomic observations, business intelligence dashboards at Newmark, and AI-powered data systems. I care less about the tool and more about whether the output actually changes how someone makes a decision — and increasingly, that means knowing when and how to apply AI to get there faster.</p>
+        <p>Before Cornell, I founded <strong>Computer Skills Clinics</strong> in Kigali — teaching 100+ students Python, robotics, and ICT. I believe the best data work starts with understanding the people the numbers are about.</p>
       </div>
-      <div class="about-stats">
-        <div class="stat-card">
-          <div class="stat-num">20K+</div>
-          <div class="stat-label">Agent locations reached via Equity Bank Rwanda</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-num">6</div>
-          <div class="stat-label">East African countries served</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-num">100+</div>
-          <div class="stat-label">Students taught programming & robotics</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-num">CTO</div>
-          <div class="stat-label">HCM hospital system — architecture to launch</div>
+      <div class="about-right">
+        <div class="about-tags">
+          <span class="tag">SQL</span>
+          <span class="tag">Python</span>
+          <span class="tag">Tableau</span>
+          <span class="tag">R</span>
+          <span class="tag">Stata</span>
+          <span class="tag">Statistical Modeling</span>
+          <span class="tag">ETL Pipelines</span>
+          <span class="tag">Panel Data</span>
+          <span class="tag">Data Visualization</span>
+          <span class="tag">Financial Modeling</span>
+          <span class="tag">Excel</span>
+          <span class="tag">Pandas</span>
+          <span class="tag">React</span>
+          <span class="tag">Node.js</span>
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">Docker</span>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- EXPERIENCE -->
 <section id="experience">
   <div class="max-w">
     <div class="section-label">Experience</div>
-    <h2>Where I've built.</h2>
+    <h2>Where I've worked.</h2>
     <div class="exp-list">
 
       <div class="exp-item reveal">
         <div class="exp-meta">
           <div class="exp-date">May 2026 — Present</div>
-          <div class="exp-company">Pickup Buddi</div>
-          <div class="exp-loc">New York, NY</div>
+          <div class="exp-company">Newmark</div>
+          <div class="exp-place">Boston, MA</div>
+          <div class="exp-badge data-badge">Data</div>
         </div>
         <div class="exp-body">
-          <div class="exp-role">Software Engineering Intern</div>
+          <div class="exp-role">Data Analyst</div>
           <ul class="exp-bullets">
-            <li>Architected full-stack features for a family-caregiver matching platform using React and Node.js</li>
-            <li>Built RESTful APIs with PostgreSQL for real-time scheduling and caregiver availability tracking</li>
-            <li>Implemented trust and safety workflows including verification flows and notification systems</li>
+            <li>Developed 5+ business analytics dashboards using <strong>SQL and Tableau</strong> to track commercial real estate market trends across 3+ business lines</li>
+            <li>Queried and transformed <strong>100K+ property and transaction records</strong> using SQL, reducing manual processing time by 30%</li>
+            <li>Translated complex market data into executive-ready business intelligence reports for senior stakeholders</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item reveal">
+        <div class="exp-meta">
+          <div class="exp-date">Oct 2025 — Present</div>
+          <div class="exp-company">AEA / Cornell LDI Lab</div>
+          <div class="exp-place">Ithaca, NY</div>
+          <div class="exp-badge data-badge">Research</div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-role">Data Editor Research Assistant</div>
+          <ul class="exp-bullets">
+            <li>Reproduced <strong>10+ empirical economic studies</strong> using Stata and R to validate data integrity against AEA replication standards</li>
+            <li>Reviewed 20+ pre-publication submissions for analytical rigor, documenting code logic and limitations across economic models</li>
+            <li>Collaborated with 5+ researchers to ensure institutional-grade data quality and reproducibility</li>
           </ul>
         </div>
       </div>
@@ -108,30 +147,31 @@
         <div class="exp-meta">
           <div class="exp-date">Jun — Aug 2025</div>
           <div class="exp-company">Equity Bank Rwanda</div>
-          <div class="exp-loc">Kigali, Rwanda</div>
+          <div class="exp-place">Kigali, Rwanda</div>
+          <div class="exp-badge eng-badge">Engineering</div>
         </div>
         <div class="exp-body">
           <div class="exp-role">Software Developer</div>
           <ul class="exp-bullets">
-            <li>Migrated backend to Node.js on Google Cloud + Docker — enabled transactions across 20,000+ agent locations in 6 countries</li>
-            <li>Redesigned app UI, increasing monthly active users by 15% across Kenya, Uganda, DRC, South Sudan, Tanzania, and Rwanda</li>
-            <li>Delivered agent and merchant solution expanding financial inclusion for East African entrepreneurs</li>
+            <li>Migrated backend to Node.js on <strong>Google Cloud + Docker</strong>, enabling transactions across 20,000+ agent locations in 6 East African countries</li>
+            <li>Redesigned app UI, increasing monthly active users by <strong>15%</strong> across Kenya, Uganda, DRC, South Sudan, Tanzania, and Rwanda</li>
           </ul>
         </div>
       </div>
 
       <div class="exp-item reveal">
         <div class="exp-meta">
-          <div class="exp-date">Sep 2025 — May 2026</div>
+          <div class="exp-date">Aug 2024 — Apr 2025</div>
           <div class="exp-company">Cornell NMSP</div>
-          <div class="exp-loc">Ithaca, NY</div>
+          <div class="exp-place">Ithaca, NY</div>
+          <div class="exp-badge data-badge">Data</div>
         </div>
         <div class="exp-body">
-          <div class="exp-role">Software Development Engineer</div>
+          <div class="exp-role">Data Analyst</div>
           <ul class="exp-bullets">
-            <li>Built Python/R data pipelines processing 1,000+ agricultural datasets for precision farming research</li>
-            <li>Designed geospatial dashboards using QGIS, Pix4D, Plotly, and Leaflet to optimize crop yield prediction</li>
-            <li>Automated reporting workflows delivering insights from on-farm trials to research and non-technical teams</li>
+            <li>Analyzed <strong>50+ yield datasets</strong> using Python and statistical methods for precision agriculture decision support</li>
+            <li>Processed 100+ drone and satellite images via Pix4D, QGIS, and Python to generate geospatial insights</li>
+            <li>Generated 10+ farmer research reports translating data findings into non-technical recommendations</li>
           </ul>
         </div>
       </div>
@@ -140,17 +180,55 @@
   </div>
 </section>
 
-<!-- PROJECTS -->
 <section id="projects">
   <div class="max-w">
     <div class="section-label">Projects</div>
-    <h2>Things I've shipped.</h2>
-    <div class="projects-grid">
+    <h2>Things I've built.</h2>
+
+    <div class="projects-row-label">
+      <span class="row-label data-label">Data Analytics</span>
+    </div>
+    <div class="projects-grid data-grid">
+
+      <a href="https://github.com/damourmaniragaba/macro-finance-analytics" target="_blank" class="project-card reveal featured-card">
+        <div class="project-tag">SQL · ETL · World Bank API</div>
+        <div class="project-name">Macro Finance Analytics</div>
+        <div class="project-desc">End-to-end analytics pipeline fetching macroeconomic data across 50+ countries from the World Bank API, loading into a normalized 5-table relational database, and surfacing insights through 6 advanced SQL queries using window functions, CTEs, and rolling averages.</div>
+        <div class="project-stack">
+          <span class="stack-pill">Python</span>
+          <span class="stack-pill">SQL</span>
+          <span class="stack-pill">SQLite</span>
+          <span class="stack-pill">Pandas</span>
+          <span class="stack-pill">Tableau</span>
+        </div>
+        <div class="project-link">View on GitHub ↗</div>
+      </a>
+
+      <a href="https://github.com/damourmaniragaba/b2b-marketing-analytics" target="_blank" class="project-card reveal featured-card">
+        <div class="project-tag">Python · Tableau · Excel</div>
+        <div class="project-name">B2B Marketing Analytics Pipeline</div>
+        <div class="project-desc">Modular data pipeline processing 6 email campaigns — automating bounce classification into hard, soft, and policy-block tiers, generating 5 analysis charts, and producing a structured Excel tracking report for non-technical stakeholders.</div>
+        <div class="project-stack">
+          <span class="stack-pill">Python</span>
+          <span class="stack-pill">Pandas</span>
+          <span class="stack-pill">Matplotlib</span>
+          <span class="stack-pill">Excel</span>
+          <span class="stack-pill">Tableau</span>
+        </div>
+        <div class="project-link">View on GitHub ↗</div>
+      </a>
+
+    </div>
+
+    <div class="projects-row-label" style="margin-top: 48px;">
+      <span class="row-label eng-label">Engineering</span>
+    </div>
+    <div class="projects-grid eng-grid">
 
       <a href="https://hcm-frontend-service.vercel.app/" target="_blank" class="project-card reveal">
         <div class="project-tag">Healthcare · CTO</div>
         <div class="project-name">HCM Appointment System</div>
-        <div class="project-desc">Full-stack hospital appointment system (web & USSD) reducing patient wait times and enabling real-time doctor-patient scheduling across Rwandan hospitals. Led as CTO.</div>
+        <div class="project-desc">Full-stack hospital appointment system (web & USSD) reducing patient wait times across Rwandan hospitals. Led architecture and development as CTO.</div>
         <div class="project-stack">
           <span class="stack-pill">React</span>
           <span class="stack-pill">Node.js</span>
@@ -161,9 +239,9 @@
       </a>
 
       <a href="https://quonvoy-website.vercel.app/" target="_blank" class="project-card reveal">
-        <div class="project-tag">Mobile · AR/GPS · 🏆 Award Winner</div>
+        <div class="project-tag">Mobile · AR/GPS · 🏆 Award</div>
         <div class="project-name">Quonvoy</div>
-        <div class="project-desc">AR/GPS/WPS-powered mobile app with React Native and Unity 3D. Contributed to 15% sales increase for 2 consecutive years. Awarded Prophead of the Year 2022.</div>
+        <div class="project-desc">AR/GPS/WPS-powered mobile app contributing to 15% sales increase for 2 consecutive years. Awarded Prophead of the Year 2022.</div>
         <div class="project-stack">
           <span class="stack-pill">C#</span>
           <span class="stack-pill">React Native</span>
@@ -174,9 +252,9 @@
       </a>
 
       <a href="https://btcs.gg/" target="_blank" class="project-card reveal">
-        <div class="project-tag">Full-Stack · Web Platform</div>
+        <div class="project-tag">Full-Stack · Web</div>
         <div class="project-name">BTCs</div>
-        <div class="project-desc">Casino leaderboard and betting platform with GraphQL and REST APIs deployed on AWS/Azure. Optimized SQL Server performance through indexing and query tuning.</div>
+        <div class="project-desc">Casino leaderboard and betting platform with GraphQL and REST APIs on AWS/Azure. Optimized SQL Server performance through indexing and query tuning.</div>
         <div class="project-stack">
           <span class="stack-pill">React</span>
           <span class="stack-pill">Next.js</span>
@@ -191,54 +269,81 @@
   </div>
 </section>
 
-<!-- LEADERSHIP -->
 <section id="leadership">
   <div class="max-w">
     <div class="section-label">Leadership & Impact</div>
-    <h2>Beyond the code.</h2>
+    <h2>Beyond the work.</h2>
     <div class="leadership-grid">
 
       <div class="lead-card reveal">
-        <div class="lead-org">Computer Skills Clinics (CSCs)</div>
-        <div class="lead-role-date">Founder & President · Jan 2024 — Present · Kigali, Rwanda</div>
+        <div class="lead-header">
+          <div class="lead-org">Empower Them</div>
+          <div class="lead-award">$10K Davis Peace Grant</div>
+        </div>
+        <div class="lead-role-date">Founder & President · Mar 2025 — Present</div>
         <ul class="lead-bullets">
-          <li>Founded and scaled CSCs to equip 100+ students with Python, robotics, and digital literacy</li>
-          <li>Designed hands-on ICT curriculum delivered through team-based competitions</li>
-          <li>Coordinated virtual and in-person trainings across student cohorts</li>
+          <li>Sole Cornell awardee — launched women's economic empowerment initiative in Rwanda directing 20-member team</li>
+          <li>Increased household income by 15% through financial literacy training and microenterprise planning</li>
         </ul>
       </div>
 
       <div class="lead-card reveal">
-        <div class="lead-org">Underrepresented Minorities in Computing (URMC)</div>
-        <div class="lead-role-date">Associate · Aug 2024 — Present · Cornell University</div>
+        <div class="lead-header">
+          <div class="lead-org">Computer Skills Clinics (CSCs)</div>
+          <div class="lead-award">100+ students</div>
+        </div>
+        <div class="lead-role-date">Founder & President · Jan 2024 — Present · Kigali, Rwanda</div>
         <ul class="lead-bullets">
-          <li>Led mentorship, networking, and professional development initiatives for underrepresented CS students</li>
-          <li>Organized technical workshops on programming and software development</li>
-          <li>Partnered with faculty to strengthen DEI across Cornell's computing disciplines</li>
+          <li>Founded and scaled CSCs equipping students with Python, robotics, and digital literacy</li>
+          <li>Designed hands-on ICT curriculum through team-based competitions</li>
+        </ul>
+      </div>
+
+      <div class="lead-card reveal">
+        <div class="lead-header">
+          <div class="lead-org">Impact Investing at Cornell</div>
+          <div class="lead-award">Financial Analyst</div>
+        </div>
+        <div class="lead-role-date">Aug 2024 — Present</div>
+        <ul class="lead-bullets">
+          <li>Conducted valuation and due diligence across 10+ companies integrating ESG metrics</li>
+          <li>Developed investment memos with risk-return trade-offs for 12-member team</li>
+        </ul>
+      </div>
+
+      <div class="lead-card reveal">
+        <div class="lead-header">
+          <div class="lead-org">Cornell Emerging Markets Institute</div>
+          <div class="lead-award">Research Assistant</div>
+        </div>
+        <div class="lead-role-date">Jan 2025 — Present</div>
+        <ul class="lead-bullets">
+          <li>Built analytical framework on Brazil venture capital exposure across liquidity, FX risk, and governance constraints</li>
+          <li>Evaluated 20+ industry reports and market datasets on venture secondaries evolution</li>
         </ul>
       </div>
 
     </div>
 
-    <!-- Awards inline under leadership -->
     <div class="awards-row reveal">
       <span class="award-pill">🏆 Prophead of the Year 2022</span>
-      <span class="award-pill">AI Ignite Fellow</span>
-      <span class="award-pill">2025 CodePath Fellow</span>
+      <span class="award-pill">Davis Project for Peace Grantee</span>
+      <span class="award-pill">EY Case Competition — 1st Runner-Up</span>
+      <span class="award-pill">Laidlaw Research Fellow</span>
+      <span class="award-pill">LeFrak-Friedberg Scholar</span>
       <span class="award-pill">Goldman Sachs Engineering Summit 2025</span>
+      <span class="award-pill">AI Ignite Fellow</span>
       <span class="award-pill">ColorStack</span>
       <span class="award-pill">NSBE</span>
-      <span class="award-pill">AfroTech</span>
     </div>
   </div>
 </section>
 
-<!-- CONTACT -->
 <section id="contact">
   <div class="max-w contact-inner">
     <div class="section-label">Contact</div>
-    <h2>Let's build something.</h2>
-    <p class="contact-sub">Open to internships, collaborations, and conversations about technology and impact.</p>
+    <h2>Let's talk data.</h2>
+    <p class="contact-sub">Open to data analyst, data science, and AI/analytics roles across industries. Also open to conversations about technology, impact, and what good data work actually looks like.</p>
     <div class="contact-links">
       <a href="mailto:jm2876@cornell.edu" class="contact-link">jm2876@cornell.edu</a>
       <a href="https://linkedin.com/in/jeandamourmaniragaba/" target="_blank" class="contact-link">LinkedIn</a>
