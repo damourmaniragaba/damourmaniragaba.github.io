@@ -1,6 +1,6 @@
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-/* ══════════ LIVE OLS SCATTER — the hero is a regression you can disturb ══════════ */
+/* ══════════ LIVE OLS SCATTER : the hero is a regression you can disturb ══════════ */
 const canvas = document.getElementById('hero-canvas');
 const ctx = canvas.getContext('2d');
 const hero = document.getElementById('hero');
@@ -109,7 +109,7 @@ function renderFrame(dt) {
     ctx.beginPath();
     ctx.arc(p.x, p.y, 2 + hot * 1.6, 0, Math.PI * 2);
     ctx.fillStyle = hot > 0.12
-      ? `rgba(194,65,12,${0.25 + hot * 0.45})`
+      ? `rgba(39,67,235,${0.2 + hot * 0.4})`
       : 'rgba(27,24,16,0.14)';
     ctx.fill();
   }
@@ -267,7 +267,7 @@ window.addEventListener('load', () => {
   });
 });
 
-/* ══════════ SQL CONSOLE — query the portfolio ══════════ */
+/* ══════════ SQL CONSOLE : query the portfolio ══════════ */
 const termBody = document.getElementById('terminalBody');
 const termForm = document.getElementById('terminalForm');
 const termInput = document.getElementById('terminalInput');
@@ -290,8 +290,8 @@ const DB = {
   experience: {
     headers: ['role', 'company', 'period', 'headline'],
     rows: [
-      ['Data Analyst', 'Newmark', '2026—', '100K+ records, -30% processing time'],
-      ['Data Editor RA', 'AEA / Cornell LDI', '2025—', '10+ studies reproduced (Stata, R)'],
+      ['Data Analyst', 'Newmark', '2026-', '100K+ records, -30% processing time'],
+      ['Data Editor RA', 'AEA / Cornell LDI', '2025-', '10+ studies reproduced (Stata, R)'],
       ['Software Developer', 'Equity Bank Rwanda', '2025', '20K+ agent locations, 6 countries'],
       ['Data Analyst', 'Cornell NMSP', '2024-25', '50+ yield datasets, geospatial ML']
     ]
@@ -322,7 +322,7 @@ const DB = {
     rows: [
       ['Davis Project for Peace Grant ($10K, sole Cornell awardee)', '2025'],
       ['Goldman Sachs Engineering Summit', '2025'],
-      ['EY Case Competition — 1st Runner-Up', '2025'],
+      ['EY Case Competition 1st Runner-Up', '2025'],
       ['Laidlaw Research Fellow', '2024'],
       ['LeFrak-Friedberg Scholar', '2024'],
       ['Prophead of the Year 🏆', '2022']
@@ -361,7 +361,7 @@ function runQuery(raw) {
   };
 
   if (/\bdrop\b|\bdelete\b|\btruncate\b/.test(lq)) {
-    termPrint("ERROR: permission denied. Nice try — this portfolio is ACID compliant. 🔒", 't-error');
+    termPrint("ERROR: permission denied. Nice try, this portfolio is ACID compliant. 🔒", 't-error');
   } else if (/show\s+tables|\.tables/.test(lq)) {
     termPrint('experience  projects  skills  awards  contact', 't-result');
   } else if (/help|\.help/.test(lq)) {
@@ -373,7 +373,7 @@ function runQuery(raw) {
       const t = DB.projects;
       const rows = t.rows.filter(r => r[1] === 'data');
       termPrint(asciiTable(t.headers, rows), 't-table');
-      termPrint(`${rows.length} rows returned — full pipelines, not toy notebooks.`, 't-muted');
+      termPrint(`${rows.length} rows returned. Full pipelines, not toy notebooks.`, 't-muted');
     } else respond('projects');
   } else if (lq.includes('skill')) {
     respond('skills');
