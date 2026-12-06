@@ -154,7 +154,7 @@ const tickerItems = [
   'Statistical Modeling', 'ETL Pipelines', 'Data Visualization', 'Regression Analysis',
   'Pandas', 'NumPy', 'Panel Data', 'Business Intelligence', 'Predictive Modeling',
   'NLP', 'Excel', 'Stata', 'PostgreSQL', 'Docker', 'Google Cloud', 'AWS',
-  'React', 'Node.js', 'Newmark', 'AEA/LDI Lab', 'Cornell NMSP', 'Equity Bank Rwanda',
+  'React', 'Node.js', 'World Bank', 'Newmark', 'AEA/LDI Lab', 'Cornell NMSP', 'Equity Bank Rwanda',
   'Financial Modeling', 'ESG Analysis', 'Market Analytics', 'A/B Testing'
 ];
 const track = document.getElementById('ticker');
@@ -290,7 +290,8 @@ const DB = {
   experience: {
     headers: ['role', 'company', 'period', 'headline'],
     rows: [
-      ['Data Analyst', 'Newmark', '2026-', '100K+ records, -30% processing time'],
+      ['Summer Analyst', 'World Bank', '2027', 'incoming, Washington DC'],
+      ['Data Analyst', 'Newmark', '2026', '100K+ records, -30% processing time'],
       ['Data Editor RA', 'AEA / Cornell LDI', '2025-', '10+ studies reproduced (Stata, R)'],
       ['Software Developer', 'Equity Bank Rwanda', '2025', '20K+ agent locations, 6 countries'],
       ['Data Analyst', 'Cornell NMSP', '2024-25', '50+ yield datasets, geospatial ML']
@@ -300,10 +301,12 @@ const DB = {
     headers: ['name', 'category', 'stack'],
     rows: [
       ['Macro Finance Analytics', 'data', 'Python, SQL, SQLite, Tableau'],
+      ['Prediction Markets Analysis', 'data', 'Python, Pandas, statsmodels'],
       ['B2B Marketing Analytics', 'data', 'Python, Pandas, Excel, Tableau'],
       ['HCM Appointment System', 'eng', 'React, Node.js, PostgreSQL, USSD'],
       ['Quonvoy 🏆', 'eng', 'C#, React Native, Unity 3D, AR/GPS'],
-      ['BTCs', 'eng', 'React, Next.js, GraphQL, AWS']
+      ['BTCs', 'eng', 'React, Next.js, GraphQL, AWS'],
+      ['Mobius EM Fund site', 'eng', 'HTML, CSS, GitHub Pages']
     ]
   },
   skills: {
