@@ -294,7 +294,7 @@ const DB = {
       ['Data Analyst', 'Newmark', '2026', '100K+ records, -30% processing time'],
       ['Data Editor RA', 'AEA / Cornell LDI', '2025-', '10+ studies reproduced (Stata, R)'],
       ['Software Developer', 'Equity Bank Rwanda', '2025', '20K+ agent locations, 6 countries'],
-      ['Data Analyst', 'Cornell NMSP', '2024-25', '50+ yield datasets, geospatial ML']
+      ['Data Analyst', 'Cornell NMSP', '2024-25', '50+ yield datasets, drone imagery']
     ]
   },
   projects: {
@@ -325,9 +325,9 @@ const DB = {
     rows: [
       ['Davis Project for Peace Grant ($10K, sole Cornell awardee)', '2025'],
       ['Goldman Sachs Engineering Summit', '2025'],
-      ['EY Case Competition 1st Runner-Up', '2025'],
-      ['Laidlaw Research Fellow', '2024'],
-      ['LeFrak-Friedberg Scholar', '2024'],
+      ['EY Case Competition 1st Runner-Up', ''],
+      ['Laidlaw Research Fellow', ''],
+      ['LeFrak-Friedberg Scholar', ''],
       ['Prophead of the Year 🏆', '2022']
     ]
   },

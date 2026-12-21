@@ -175,6 +175,7 @@ h1 {
 .hero-figure { justify-self: end; position: relative; }
 .figure-frame {
   position: relative;
+  width: fit-content; margin-inline: auto;
   padding: 10px;
   background: var(--card);
   border: 1px solid var(--line);
@@ -556,6 +557,8 @@ footer {
   #hero { padding: 110px 20px 130px; min-height: auto; }
   .hero-inner { grid-template-columns: 1fr; gap: 44px; }
   .hero-figure { justify-self: start; }
+  .figure-frame { margin-inline: 0; }
+  .hero-figure figcaption { text-align: left; }
   .hero-photo { width: 200px; height: 250px; }
   .regression-readout { position: static; margin: 40px auto 0; max-width: 1100px; width: 100%; }
 
