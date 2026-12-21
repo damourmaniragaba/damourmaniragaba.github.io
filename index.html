@@ -3,471 +3,195 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jean D'Amour Maniragaba | Data Science & Economics</title>
-<meta name="description" content="Jean D'Amour Maniragaba. Data analyst at Cornell: SQL, Python, Tableau, statistical modeling. Open to data analyst, data science, and data engineering roles.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📈</text></svg>">
+<title>Jean D'Amour Maniragaba</title>
+<meta name="description" content="Jean D'Amour Maniragaba studies data science and economics at Cornell and is interested in AI for the people it usually reaches last. Incoming World Bank Summer Analyst, 2027.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M50 0L100 50L50 100L0 50Z' fill='%23141210'/><path d='M50 22L78 50L50 78L22 50Z' fill='%23fff'/><path d='M50 36L64 50L50 64L36 50Z' fill='%23a3301c'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+<header>
+  <a href="#top" class="me">Jean D'Amour</a>
+  <nav>
+    <a href="#projects">Projects</a>
+    <a href="#work">Work</a>
+    <a href="#community">Community</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-<nav id="navbar">
-  <a href="#hero" class="nav-logo">jdm<span class="blink">_</span></a>
-  <ul class="nav-links" id="navLinks">
-    <li><a href="#about" data-section="about">About</a></li>
-    <li><a href="#experience" data-section="experience">Experience</a></li>
-    <li><a href="#projects" data-section="projects">Projects</a></li>
-    <li><a href="#leadership" data-section="leadership">Leadership</a></li>
-    <li><a href="#console" data-section="console">Console</a></li>
-    <li><a href="#contact" data-section="contact" class="nav-cta">Contact</a></li>
-  </ul>
-  <button class="nav-mobile-btn" id="mobileBtn" aria-label="Open menu" aria-expanded="false">
-    <span></span><span></span>
-  </button>
-</nav>
+<main id="top">
 
-<div class="mobile-menu" id="mobileMenu">
-  <a href="#about" class="mobile-link"><span>01</span>About</a>
-  <a href="#experience" class="mobile-link"><span>02</span>Experience</a>
-  <a href="#projects" class="mobile-link"><span>03</span>Projects</a>
-  <a href="#leadership" class="mobile-link"><span>04</span>Leadership</a>
-  <a href="#console" class="mobile-link"><span>05</span>Console</a>
-  <a href="#contact" class="mobile-link"><span>06</span>Contact</a>
-</div>
-
-<!-- HERO -->
-<section id="hero">
-  <canvas id="hero-canvas" aria-hidden="true"></canvas>
-
-  <div class="hero-inner">
-    <div class="hero-copy">
-      <div class="hero-eyebrow reveal">Cornell · Data Science &amp; Economics · Incoming World Bank '27</div>
-      <h1 class="reveal">
-        Jean <em>D'Amour</em><br>Maniragaba
-      </h1>
-      <p class="hero-sub reveal">Data analyst who ships. <strong>SQL pipelines, statistical models across 200K+ economic observations, dashboards at Newmark.</strong> I started out teaching kids Python in Kigali, and I still judge my work the same way: did it help someone decide?</p>
-      <div class="hero-cta reveal">
-        <a href="#projects" class="btn-primary">See the work <span class="btn-arrow">→</span></a>
-        <a href="#console" class="btn-ghost">Query me in SQL</a>
-      </div>
-    </div>
-
-    <figure class="hero-figure reveal">
-      <div class="figure-frame">
-        <img src="assets/headshot.jpg" alt="Jean D'Amour Maniragaba" class="hero-photo">
-      </div>
-    </figure>
+<section class="hero">
+  <div class="hello">
+    <h1>Jean D'Amour Maniragaba</h1>
+    <p class="lead">I want to build AI that works for the people it usually reaches last.</p>
+    <p>I started by building things in Rwanda: hospital booking that runs on phones with no internet, a banking backend behind 20,000 agent locations, and coding classes for 100+ students.</p>
+    <p>Now I study data science and economics at Cornell, I'm an AI Ignite Fellow, and in summer 2027 I'm joining the World Bank in Washington, DC.</p>
+    <p class="go"><a href="#projects">See my projects</a> <a href="mailto:jm2876@cornell.edu">Email me</a></p>
   </div>
-
-  <div class="regression-readout reveal" id="regressionReadout" aria-hidden="true">
-    <span class="readout-label">Fig. 0 · live OLS. Move your cursor, disturb the data</span>
-    <span class="readout-vals">ŷ = <span id="rInt">0.00</span> + <span id="rSlope">0.00</span>x&nbsp;·&nbsp;R² = <span id="rR2">0.00</span></span>
-  </div>
-
-  <div class="ticker-wrap" aria-hidden="true">
-    <div class="ticker-track" id="ticker"></div>
+  <div class="art">
+    <canvas class="pattern" aria-hidden="true"></canvas>
+    <img src="assets/headshot-web.jpg" width="1000" height="1188" alt="Jean D'Amour Maniragaba">
   </div>
 </section>
 
-<!-- KPI STRIP -->
-<section id="kpis" aria-label="Key numbers">
-  <div class="max-w kpi-grid">
-    <div class="kpi reveal">
-      <div class="kpi-num"><span class="stat-num" data-target="200" data-suffix="K+">0</span></div>
-      <div class="kpi-label">observations modeled</div>
-    </div>
-    <div class="kpi reveal">
-      <div class="kpi-num"><span class="stat-num" data-target="100" data-suffix="K+">0</span></div>
-      <div class="kpi-label">records queried in SQL</div>
-    </div>
-    <div class="kpi reveal">
-      <div class="kpi-num"><span class="stat-num" data-target="100" data-suffix="+">0</span></div>
-      <div class="kpi-label">students taught to code</div>
-    </div>
-    <div class="kpi reveal">
-      <div class="kpi-num">$<span class="stat-num" data-target="10" data-suffix="K">0</span></div>
-      <div class="kpi-label">Davis Peace Grant</div>
-    </div>
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section id="about">
-  <div class="max-w">
-    <div class="section-head reveal">
-      <span class="section-num">01</span>
-      <span class="section-title">About</span>
-      <span class="section-rule"></span>
-    </div>
-    <div class="about-grid">
-      <div class="about-text reveal">
-        <h2>Numbers are about <em>people.</em></h2>
-        <p>I'm Jean, a Data Science and Economics student at Cornell. My work lives in <strong>SQL, Python, and Tableau</strong>: analytics pipelines, statistical models over 200K+ macro observations, and dashboards people actually open.</p>
-        <p>Before Cornell I founded <strong>Computer Skills Clinics</strong> in Kigali and taught 100+ kids to code. That experience set my bar: the tool matters less than whether the output changes a decision.</p>
-      </div>
-      <div class="about-side reveal">
-        <div class="toolkit-caption">Table 1: toolkit, sorted by hours logged</div>
-        <div class="skill-bars" id="skillBars">
-          <div class="skill-row" data-w="96"><span class="skill-name">SQL</span><span class="skill-track"><span class="skill-fill"></span></span></div>
-          <div class="skill-row" data-w="94"><span class="skill-name">Python · Pandas</span><span class="skill-track"><span class="skill-fill"></span></span></div>
-          <div class="skill-row" data-w="82"><span class="skill-name">Tableau · Data Viz</span><span class="skill-track"><span class="skill-fill"></span></span></div>
-          <div class="skill-row" data-w="78"><span class="skill-name">R · Stata</span><span class="skill-track"><span class="skill-fill"></span></span></div>
-          <div class="skill-row" data-w="74"><span class="skill-name">Statistical Modeling</span><span class="skill-track"><span class="skill-fill"></span></span></div>
-          <div class="skill-row" data-w="70"><span class="skill-name">ETL Pipelines</span><span class="skill-track"><span class="skill-fill"></span></span></div>
-          <div class="skill-row" data-w="64"><span class="skill-name">React · Node.js</span><span class="skill-track"><span class="skill-fill"></span></span></div>
-          <div class="skill-row" data-w="58"><span class="skill-name">PostgreSQL · Docker</span><span class="skill-track"><span class="skill-fill"></span></span></div>
-        </div>
-        <div class="about-tags">
-          <span class="tag">Excel</span><span class="tag">Financial Modeling</span><span class="tag">Panel Data</span><span class="tag">NumPy</span><span class="tag">Google Cloud</span><span class="tag">AWS</span><span class="tag">QGIS</span><span class="tag">A/B Testing</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- EXPERIENCE -->
-<section id="experience">
-  <div class="max-w">
-    <div class="section-head reveal">
-      <span class="section-num">02</span>
-      <span class="section-title">Experience</span>
-      <span class="section-rule"></span>
-    </div>
-    <h2 class="reveal">Where I've worked.</h2>
-
-    <div class="exp-list">
-
-      <article class="exp-item reveal">
-        <div class="exp-meta">
-          <div class="exp-date">Summer 2027</div>
-          <div class="exp-company">World Bank</div>
-          <div class="exp-place">Washington, DC</div>
-          <span class="exp-badge">Incoming</span>
-        </div>
-        <div class="exp-body">
-          <div class="exp-role">Summer Analyst</div>
-          <ul class="exp-bullets">
-            <li><strong>Incoming:</strong> joining the World Bank in Washington for summer 2027</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="exp-item reveal">
-        <div class="exp-meta">
-          <div class="exp-date">May - Aug 2026</div>
-          <div class="exp-company">Newmark</div>
-          <div class="exp-place">Boston, MA</div>
-          <span class="exp-badge">Data Analytics</span>
-        </div>
-        <div class="exp-body">
-          <div class="exp-role">Data Analyst</div>
-          <ul class="exp-bullets">
-            <li><strong>SQL, Tableau:</strong> built 5+ dashboards tracking commercial real estate trends across 3 business lines</li>
-            <li><strong>ETL:</strong> queried and transformed 100K+ property records, cutting manual processing 30%</li>
-            <li><strong>Business intelligence:</strong> turned market data into executive-ready reports</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="exp-item reveal">
-        <div class="exp-meta">
-          <div class="exp-date">Oct 2025 - Present</div>
-          <div class="exp-company">AEA / Cornell LDI Lab</div>
-          <div class="exp-place">Ithaca, NY</div>
-          <span class="exp-badge">Data Research</span>
-        </div>
-        <div class="exp-body">
-          <div class="exp-role">Data Editor Research Assistant</div>
-          <ul class="exp-bullets">
-            <li><strong>Stata, R:</strong> reproduced 10+ empirical economic studies to AEA replication standards</li>
-            <li><strong>Data quality:</strong> reviewed 20+ pre-publication submissions for rigor and reproducibility</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="exp-item reveal">
-        <div class="exp-meta">
-          <div class="exp-date">Jun - Aug 2025</div>
-          <div class="exp-company">Equity Bank Rwanda</div>
-          <div class="exp-place">Kigali, Rwanda</div>
-          <span class="exp-badge">Engineering</span>
-        </div>
-        <div class="exp-body">
-          <div class="exp-role">Software Developer</div>
-          <ul class="exp-bullets">
-            <li><strong>Node.js, Google Cloud, Docker:</strong> migrated the backend serving 20,000+ agent locations in 6 countries</li>
-            <li><strong>Product:</strong> redesigned the app UI, monthly active users up 15%</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="exp-item reveal">
-        <div class="exp-meta">
-          <div class="exp-date">Aug 2024 - Apr 2025</div>
-          <div class="exp-company">Cornell NMSP</div>
-          <div class="exp-place">Ithaca, NY</div>
-          <span class="exp-badge">Data Analytics</span>
-        </div>
-        <div class="exp-body">
-          <div class="exp-role">Data Analyst</div>
-          <ul class="exp-bullets">
-            <li><strong>Python, statistics:</strong> analyzed 50+ yield datasets for precision agriculture decisions</li>
-            <li><strong>Geospatial data:</strong> processed 100+ drone and satellite images with QGIS and Pix4D</li>
-          </ul>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<!-- PROJECTS -->
 <section id="projects">
-  <div class="max-w">
-    <div class="section-head reveal">
-      <span class="section-num">03</span>
-      <span class="section-title">Projects</span>
-      <span class="section-rule"></span>
+  <h2>Projects</h2>
+
+  <div class="finding">
+    <div class="ask">
+      <h3>Do longshot bets pay off?</h3>
+      <p>Two classmates and I pulled 745,709 Polymarket positions to find out. At first the answer looked like a big yes. Take away the luckiest trades and watch it change.</p>
+      <div class="picks" role="group" aria-label="Which trades to include">
+        <button aria-pressed="true" data-v="2.50" data-t="Longshots look like a brilliant bet.">Every trade</button>
+        <button aria-pressed="false" data-v="0.59" data-t="Shrink the 1% biggest wins and most of the gain goes with them.">Cap the top&nbsp;1%</button>
+        <button aria-pressed="false" data-v="0.08" data-t="Take those wins out completely and almost nothing is left.">Drop the top&nbsp;1%</button>
+        <button aria-pressed="false" data-v="-0.47" data-t="Without the top 5%, longshots do worse than ordinary bets.">Drop the top&nbsp;5%</button>
+      </div>
     </div>
-    <h2 class="reveal">Things I've built.</h2>
-
-    <div class="filter-row reveal" aria-label="Filter projects">
-      <button class="filter-btn active" data-filter="all">All <span class="filter-count">7</span></button>
-      <button class="filter-btn" data-filter="data">Data Analytics <span class="filter-count">3</span></button>
-      <button class="filter-btn" data-filter="eng">Engineering <span class="filter-count">4</span></button>
+    <div class="answer">
+      <p class="num" id="num">+$2.50</p>
+      <p class="unit">extra average return per $1 on longshots</p>
+      <div class="scale" aria-hidden="true"><div class="bar" id="bar"></div><div class="zero"></div></div>
+      <p class="say" id="say" aria-live="polite">Longshots look like a brilliant bet.</p>
+      <p class="note">Longshots are shares bought under 20 cents, compared with shares bought at 20 to 80 cents. OLS with controls, 552,451 positions before trimming. <a href="https://github.com/phamlehaan-collab/Prediction-Markets-Analysis" target="_blank" rel="noopener">Read the full analysis</a></p>
     </div>
+  </div>
 
-    <div class="projects-grid" id="projectsGrid">
+  <div class="filter" role="group" aria-label="Filter projects">
+    <button aria-pressed="true" data-f="all">All</button>
+    <button aria-pressed="false" data-f="data">Data</button>
+    <button aria-pressed="false" data-f="eng">Engineering</button>
+  </div>
 
-      <a href="https://github.com/damourmaniragaba/macro-finance-analytics" target="_blank" rel="noopener" class="project-card reveal" data-cat="data">
-        <div class="project-top">
-          <span class="project-tag">Data · SQL · ETL</span>
-          <span class="project-idx">P·01</span>
-        </div>
-        <div class="project-name">Macro Finance Analytics</div>
-        <div class="project-desc">World Bank API to a normalized 5-table SQLite database, queried with window functions, CTEs, and rolling averages across 50+ countries.</div>
-        <div class="project-stack">
-          <span class="stack-pill">Python</span><span class="stack-pill">SQL</span><span class="stack-pill">SQLite</span><span class="stack-pill">Pandas</span><span class="stack-pill">Tableau</span>
-        </div>
-        <div class="project-link">View on GitHub <span>↗</span></div>
-      </a>
+  <ul class="rows" id="list">
+    <li data-c="data">
+      <h3><a href="https://github.com/phamlehaan-collab/Prediction-Markets-Analysis" target="_blank" rel="noopener">Prediction Markets Analysis</a></h3>
+      <div><p>What makes a Polymarket trader successful? We tested two preregistered hypotheses. The data supported neither, and the write-up says why.</p>
+      <p class="tools">Python, Pandas, statsmodels, Seaborn, REST APIs</p></div>
+    </li>
+    <li data-c="data">
+      <h3><a href="https://github.com/damourmaniragaba/macro-finance-analytics" target="_blank" rel="noopener">Macro Finance Analytics</a></h3>
+      <div><p>GDP, inflation and exchange rates for 50+ countries, from the World Bank API into a 5-table database I query with window functions and CTEs.</p>
+      <p class="tools">Python, SQL, SQLite, Pandas, Tableau</p></div>
+    </li>
+    <li data-c="data">
+      <h3><a href="https://github.com/damourmaniragaba/b2b-marketing-analytics" target="_blank" rel="noopener">B2B Marketing Analytics</a></h3>
+      <div><p>Sorts bounced emails from 6 campaigns into hard, soft and blocked, then writes the Excel report for the marketing team.</p>
+      <p class="tools">Python, Pandas, Matplotlib, Excel, Tableau</p></div>
+    </li>
+    <li data-c="eng">
+      <h3><a href="https://hcm-frontend-service.vercel.app/" target="_blank" rel="noopener">HCM Appointment System</a></h3>
+      <div><p>Hospital booking for Rwanda, on the web and over USSD so any phone can use it. I led it as CTO.</p>
+      <p class="tools">React, Node.js, PostgreSQL, USSD</p></div>
+    </li>
+    <li data-c="eng">
+      <h3><a href="https://quonvoy-website.vercel.app/" target="_blank" rel="noopener">Quonvoy</a></h3>
+      <div><p>An AR and GPS mobile app that contributed to 15% higher sales two years in a row. It won me Prophead of the Year in 2022.</p>
+      <p class="tools">C#, React Native, Unity 3D</p></div>
+    </li>
+    <li data-c="eng">
+      <h3><a href="https://btcs.gg/" target="_blank" rel="noopener">BTCs</a></h3>
+      <div><p>Leaderboard and betting platform. I worked on the GraphQL and REST APIs and made the database queries faster.</p>
+      <p class="tools">React, Next.js, PostgreSQL, GraphQL, AWS</p></div>
+    </li>
+    <li data-c="eng">
+      <h3><a href="https://mobiusemfund.org" target="_blank" rel="noopener">Mobius Emerging Markets Fund</a></h3>
+      <div><p>I manage the website for the student fund's foundation at Cornell.</p>
+      <p class="tools">HTML, CSS, GitHub Pages</p></div>
+    </li>
+  </ul>
+</section>
 
-      <a href="https://github.com/damourmaniragaba/b2b-marketing-analytics" target="_blank" rel="noopener" class="project-card reveal" data-cat="data">
-        <div class="project-top">
-          <span class="project-tag">Data · Python · Tableau</span>
-          <span class="project-idx">P·02</span>
-        </div>
-        <div class="project-name">B2B Marketing Analytics</div>
-        <div class="project-desc">Automated bounce classification for 6 email campaigns, 5 analysis charts, and an Excel report stakeholders actually read.</div>
-        <div class="project-stack">
-          <span class="stack-pill">Python</span><span class="stack-pill">Pandas</span><span class="stack-pill">Matplotlib</span><span class="stack-pill">Excel</span><span class="stack-pill">Tableau</span>
-        </div>
-        <div class="project-link">View on GitHub <span>↗</span></div>
-      </a>
+<section id="work">
+  <h2>Work</h2>
+  <ul class="rows">
+    <li>
+      <div><h3>World Bank</h3><p class="when">Summer 2027, Washington, DC</p></div>
+      <div><p class="role">Incoming Summer Analyst</p></div>
+    </li>
+    <li>
+      <div><h3>Newmark</h3><p class="when">May to Aug 2026, Boston</p></div>
+      <div><p class="role">Data Analyst</p>
+      <p><b>SQL and Tableau:</b> 5+ dashboards on commercial real estate trends for 3 business lines.</p>
+      <p><b>ETL:</b> cleaned 100K+ property records and cut manual processing by 30%.</p></div>
+    </li>
+    <li>
+      <div><h3>AEA / Cornell LDI Lab</h3><p class="when">Oct 2025 to now, Ithaca</p></div>
+      <div><p class="role">Data Editor Research Assistant</p>
+      <p><b>Stata and R:</b> re-ran 10+ economics papers to check that the results hold up.</p>
+      <p><b>Data quality:</b> reviewed 20+ submissions before publication.</p></div>
+    </li>
+    <li>
+      <div><h3>Equity Bank Rwanda</h3><p class="when">Jun to Aug 2025, Kigali</p></div>
+      <div><p class="role">Software Developer</p>
+      <p><b>Node.js, Google Cloud, Docker:</b> moved the backend behind 20,000+ agent locations in 6 countries.</p>
+      <p><b>Product:</b> redesigned the app, and monthly active users grew 15%.</p></div>
+    </li>
+    <li>
+      <div><h3>Cornell NMSP</h3><p class="when">Aug 2024 to Apr 2025, Ithaca</p></div>
+      <div><p class="role">Data Analyst</p>
+      <p><b>Python and statistics:</b> 50+ crop yield datasets, turned into advice farmers could use.</p>
+      <p><b>Geospatial data:</b> 100+ drone and satellite images in QGIS and Pix4D.</p></div>
+    </li>
+  </ul>
+</section>
 
-      <a href="https://github.com/phamlehaan-collab/Prediction-Markets-Analysis" target="_blank" rel="noopener" class="project-card reveal" data-cat="data">
-        <div class="project-top">
-          <span class="project-tag">Data · Python · OLS</span>
-          <span class="project-idx">P·03</span>
-        </div>
-        <div class="project-name">Prediction Markets Analysis</div>
-        <div class="project-desc">What makes a successful Polymarket trader? With two classmates, I pulled 745K+ positions across 2,000 wallets from the Polymarket API and tested two preregistered hypotheses with OLS. Neither survived scrutiny, and reporting that honestly is the job.</div>
-        <div class="project-stack">
-          <span class="stack-pill">Python</span><span class="stack-pill">Pandas</span><span class="stack-pill">statsmodels</span><span class="stack-pill">Seaborn</span><span class="stack-pill">REST APIs</span>
-        </div>
-        <div class="project-link">View on GitHub <span>↗</span></div>
-      </a>
+<section id="community">
+  <h2>Community</h2>
+  <ul class="rows">
+    <li>
+      <div><h3>Empower Them</h3><p class="when">Founder, since Mar 2025</p></div>
+      <div><p>A 20-person team helping women in Rwanda run small businesses. Household income rose 15%. Funded by a $10,000 Davis Projects for Peace grant, the only one awarded at Cornell.</p></div>
+    </li>
+    <li>
+      <div><h3>Computer Skills Clinics</h3><p class="when">Founder, since Jan 2024, Kigali</p></div>
+      <div><p>Python, robotics and digital skills for 100+ students, taught through team competitions.</p></div>
+    </li>
+    <li>
+      <div><h3>Impact Investing at Cornell</h3><p class="when">Financial Analyst, since Aug 2024</p></div>
+      <div><p>Valuation and due diligence on 10+ companies, with ESG metrics.</p></div>
+    </li>
+    <li>
+      <div><h3>Cornell Emerging Markets Institute</h3><p class="when">Research Assistant, since Jan 2025</p></div>
+      <div><p>Research on venture capital in Brazil: liquidity, currency risk and governance.</p></div>
+    </li>
+  </ul>
 
-      <a href="https://hcm-frontend-service.vercel.app/" target="_blank" rel="noopener" class="project-card reveal" data-cat="eng">
-        <div class="project-top">
-          <span class="project-tag">Engineering · Healthcare</span>
-          <span class="project-idx">P·04</span>
-        </div>
-        <div class="project-name">HCM Appointment System</div>
-        <div class="project-desc">Hospital appointment system (web and USSD) cutting patient wait times in Rwandan hospitals. Built and led as CTO.</div>
-        <div class="project-stack">
-          <span class="stack-pill">React</span><span class="stack-pill">Node.js</span><span class="stack-pill">PostgreSQL</span><span class="stack-pill">USSD</span>
-        </div>
-        <div class="project-link">View Project <span>↗</span></div>
-      </a>
-
-      <a href="https://quonvoy-website.vercel.app/" target="_blank" rel="noopener" class="project-card reveal" data-cat="eng">
-        <div class="project-top">
-          <span class="project-tag">Engineering · AR/GPS · 🏆</span>
-          <span class="project-idx">P·05</span>
-        </div>
-        <div class="project-name">Quonvoy</div>
-        <div class="project-desc">AR/GPS mobile app behind a 15% sales lift two years running. Prophead of the Year 2022.</div>
-        <div class="project-stack">
-          <span class="stack-pill">C#</span><span class="stack-pill">React Native</span><span class="stack-pill">Unity 3D</span><span class="stack-pill">AR/GPS</span>
-        </div>
-        <div class="project-link">View Project <span>↗</span></div>
-      </a>
-
-      <a href="https://btcs.gg/" target="_blank" rel="noopener" class="project-card reveal" data-cat="eng">
-        <div class="project-top">
-          <span class="project-tag">Engineering · Full-Stack</span>
-          <span class="project-idx">P·06</span>
-        </div>
-        <div class="project-name">BTCs</div>
-        <div class="project-desc">Leaderboard and betting platform with GraphQL and REST APIs on AWS. Tuned SQL Server with indexing and query optimization.</div>
-        <div class="project-stack">
-          <span class="stack-pill">React</span><span class="stack-pill">Next.js</span><span class="stack-pill">PostgreSQL</span><span class="stack-pill">GraphQL</span><span class="stack-pill">AWS</span>
-        </div>
-        <div class="project-link">View Project <span>↗</span></div>
-      </a>
-
-      <a href="https://mobiusemfund.org" target="_blank" rel="noopener" class="project-card reveal" data-cat="eng">
-        <div class="project-top">
-          <span class="project-tag">Engineering · Web</span>
-          <span class="project-idx">P·07</span>
-        </div>
-        <div class="project-name">Mobius Emerging Markets Fund</div>
-        <div class="project-desc">I manage the website for Cornell's Mobius Emerging Markets Fund Foundation. Hand-written HTML and CSS, no framework, served on GitHub Pages.</div>
-        <div class="project-stack">
-          <span class="stack-pill">HTML</span><span class="stack-pill">CSS</span><span class="stack-pill">GitHub Pages</span>
-        </div>
-        <div class="project-link">Visit Site <span>↗</span></div>
-      </a>
-
+  <div class="two">
+    <div>
+      <h3>Awards and fellowships</h3>
+      <p>AI Ignite Fellow, Laidlaw Research Fellow, LeFrak-Friedberg Scholar, EY Case Competition 1st runner-up, Goldman Sachs Engineering Summit 2025, ColorStack, NSBE.</p>
+    </div>
+    <div>
+      <h3>What I work with</h3>
+      <dl>
+        <dt>AI</dt><dd>Predictive modeling, NLP, TensorFlow</dd>
+        <dt>Data</dt><dd>SQL, Python, Pandas, NumPy, Tableau, Excel, ETL</dd>
+        <dt>Statistics</dt><dd>R, Stata, panel data, A/B testing</dd>
+        <dt>Engineering</dt><dd>React, Node.js, PostgreSQL, Docker, Google Cloud, AWS</dd>
+      </dl>
     </div>
   </div>
 </section>
 
-<!-- LEADERSHIP -->
-<section id="leadership">
-  <div class="max-w">
-    <div class="section-head reveal">
-      <span class="section-num">04</span>
-      <span class="section-title">Leadership &amp; Impact</span>
-      <span class="section-rule"></span>
-    </div>
-    <h2 class="reveal">Beyond the work.</h2>
-
-    <div class="leadership-grid">
-      <div class="lead-card reveal">
-        <div class="lead-header">
-          <div class="lead-org">Empower Them</div>
-          <div class="lead-award">$10K Davis Peace Grant</div>
-        </div>
-        <div class="lead-role-date">Founder &amp; President · Mar 2025 - Present</div>
-        <ul class="lead-bullets">
-          <li>Sole Cornell awardee. Women's economic empowerment initiative in Rwanda, 20-member team</li>
-          <li>Household income up 15% through financial literacy and microenterprise training</li>
-        </ul>
-      </div>
-
-      <div class="lead-card reveal">
-        <div class="lead-header">
-          <div class="lead-org">Computer Skills Clinics</div>
-          <div class="lead-award">100+ students</div>
-        </div>
-        <div class="lead-role-date">Founder &amp; President · Jan 2024 - Present · Kigali</div>
-        <ul class="lead-bullets">
-          <li>Founded clinics teaching students Python, robotics, and digital literacy</li>
-          <li>Built a hands-on ICT curriculum around team competitions</li>
-        </ul>
-      </div>
-
-      <div class="lead-card reveal">
-        <div class="lead-header">
-          <div class="lead-org">Impact Investing at Cornell</div>
-          <div class="lead-award">Financial Analyst</div>
-        </div>
-        <div class="lead-role-date">Aug 2024 - Present</div>
-        <ul class="lead-bullets">
-          <li>Valuation and due diligence across 10+ companies with ESG metrics</li>
-          <li>Investment memos on risk-return trade-offs for a 12-member team</li>
-        </ul>
-      </div>
-
-      <div class="lead-card reveal">
-        <div class="lead-header">
-          <div class="lead-org">Cornell Emerging Markets Institute</div>
-          <div class="lead-award">Research Assistant</div>
-        </div>
-        <div class="lead-role-date">Jan 2025 - Present</div>
-        <ul class="lead-bullets">
-          <li>Analytical framework on Brazil VC exposure: liquidity, FX risk, governance</li>
-          <li>Evaluated 20+ industry reports on venture secondaries</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="awards-row reveal">
-      <span class="award-pill">🏆 Prophead of the Year 2022</span>
-      <span class="award-pill">Davis Project for Peace Grantee</span>
-      <span class="award-pill">EY Case Competition 1st Runner-Up</span>
-      <span class="award-pill">Laidlaw Research Fellow</span>
-      <span class="award-pill">LeFrak-Friedberg Scholar</span>
-      <span class="award-pill">Goldman Sachs Engineering Summit 2025</span>
-      <span class="award-pill">AI Ignite Fellow</span>
-      <span class="award-pill">ColorStack</span>
-      <span class="award-pill">NSBE</span>
-    </div>
-  </div>
-</section>
-
-<!-- SQL CONSOLE -->
-<section id="console">
-  <div class="max-w">
-    <div class="section-head reveal">
-      <span class="section-num">05</span>
-      <span class="section-title">Console</span>
-      <span class="section-rule"></span>
-    </div>
-    <h2 class="reveal">Don't just read me. <em>Query me.</em></h2>
-    <p class="console-sub reveal">This site runs on a database. Ask it something, or click a suggestion.</p>
-
-    <div class="terminal reveal">
-      <div class="terminal-bar">
-        <span class="t-dot"></span><span class="t-dot"></span><span class="t-dot"></span>
-        <span class="terminal-title">jdm.db · sqlite3</span>
-      </div>
-      <div class="terminal-body" id="terminalBody">
-        <div class="t-line t-muted">-- Connected to jdm.db (5 tables: experience, projects, skills, awards, contact)</div>
-        <div class="t-line t-muted">-- Semicolons optional, judgement free.</div>
-      </div>
-      <form class="terminal-input-row" id="terminalForm">
-        <span class="t-prompt">sql&gt;</span>
-        <input type="text" id="terminalInput" autocomplete="off" spellcheck="false" placeholder="SELECT * FROM experience;" aria-label="SQL query input">
-      </form>
-    </div>
-
-    <div class="query-chips reveal">
-      <button class="chip" data-q="SELECT * FROM experience;">SELECT * FROM experience;</button>
-      <button class="chip" data-q="SELECT * FROM projects WHERE category = 'data';">projects WHERE category = 'data'</button>
-      <button class="chip" data-q="SELECT * FROM skills ORDER BY hours DESC;">skills ORDER BY hours DESC</button>
-      <button class="chip" data-q="SELECT * FROM awards;">SELECT * FROM awards;</button>
-      <button class="chip" data-q="SELECT * FROM contact WHERE hiring = TRUE;">contact WHERE hiring = TRUE</button>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
 <section id="contact">
-  <div class="max-w contact-inner">
-    <div class="section-head center reveal">
-      <span class="section-num">06</span>
-      <span class="section-title">Contact</span>
-    </div>
-    <h2 class="reveal">Let's talk <em>data.</em></h2>
-    <p class="contact-sub reveal">Looking for data analyst, data science, and data engineering roles. If you have messy data and open questions, I want to hear about them.</p>
-    <div class="contact-links reveal">
-      <a href="mailto:jm2876@cornell.edu" class="contact-link contact-primary">jm2876@cornell.edu</a>
-      <a href="https://linkedin.com/in/jeandamourmaniragaba/" target="_blank" rel="noopener" class="contact-link">LinkedIn</a>
-      <a href="https://github.com/damourmaniragaba" target="_blank" rel="noopener" class="contact-link">GitHub</a>
-    </div>
-  </div>
+  <h2>Contact</h2>
+  <p class="lead">I'm looking for data and AI roles: data analyst, data scientist or data engineer.</p>
+  <p class="mail"><a href="mailto:jm2876@cornell.edu">jm2876@cornell.edu</a></p>
+  <p class="go"><a href="https://linkedin.com/in/jeandamourmaniragaba/" target="_blank" rel="noopener">LinkedIn</a> <a href="https://github.com/damourmaniragaba" target="_blank" rel="noopener">GitHub</a></p>
 </section>
 
+</main>
+
+<canvas class="pattern strip" aria-hidden="true"></canvas>
 <footer>
-  <span class="footer-text">© 2026 Jean D'Amour Maniragaba</span>
-  <span class="footer-text footer-note">no template. coffee, SQL, and OLS.</span>
+  <span>© 2026 Jean D'Amour Maniragaba</span>
+  <span>The pattern is based on imigongo, a painting tradition from Rwanda.</span>
 </footer>
 
 <script src="script.js"></script>
