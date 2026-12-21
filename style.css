@@ -190,11 +190,6 @@ h1 {
   display: block;
   filter: contrast(1.04) saturate(0.96);
 }
-.hero-figure figcaption {
-  font-family: var(--mono); font-size: 0.64rem;
-  color: var(--ink-soft); letter-spacing: 0.05em;
-  margin-top: 14px; text-align: center;
-}
 
 /* Live regression readout */
 .regression-readout {
@@ -558,7 +553,6 @@ footer {
   .hero-inner { grid-template-columns: 1fr; gap: 44px; }
   .hero-figure { justify-self: start; }
   .figure-frame { margin-inline: 0; }
-  .hero-figure figcaption { text-align: left; }
   .hero-photo { width: 200px; height: 250px; }
   .regression-readout { position: static; margin: 40px auto 0; max-width: 1100px; width: 100%; }
 
