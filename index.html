@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Jean D'Amour Maniragaba</title>
-<meta name="description" content="Jean D'Amour Maniragaba studies data science and economics at Cornell. Interested in AI, data analytics, engineering and consulting. Incoming World Bank Summer Analyst, 2027.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M50 0L100 50L50 100L0 50Z' fill='%23141210'/><path d='M50 22L78 50L50 78L22 50Z' fill='%23fff'/><path d='M50 36L64 50L50 64L36 50Z' fill='%23a3301c'/></svg>">
+<meta name="description" content="Jean D'Amour Maniragaba studies data science and economics at Cornell. Interested in AI and machine learning, data analytics, engineering and consulting. Incoming World Bank Summer Analyst, 2027.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M50 0L100 50L50 100L0 50Z' fill='%23141210'/><path d='M50 22L78 50L50 78L22 50Z' fill='%23fff'/><path d='M50 36L64 50L50 64L36 50Z' fill='%23ffd02e'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..100,400..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -26,9 +26,15 @@
 <main id="top">
 
 <section class="hero">
-  <div class="hello">
-    <h1>Jean D'Amour Maniragaba</h1>
-    <p class="lead">I'm interested in AI, and I like problems that need both data and code.</p>
+  <div class="title">
+    <h1>Jean D'Amour <span>Maniragaba</span></h1>
+    <p class="lead">I'm interested in AI and machine learning.</p>
+  </div>
+  <div class="art" id="art">
+    <img src="assets/jean.webp" width="1000" height="940" alt="Jean D'Amour Maniragaba in a blue suit">
+    <canvas id="dots" aria-hidden="true"></canvas>
+  </div>
+  <div class="info">
     <dl>
       <dt>Data analytics</dt><dd>SQL and Tableau on 100K+ records at Newmark</dd>
       <dt>Engineering</dt><dd>Bank backend for 20,000+ agent locations, 6 countries</dd>
@@ -37,9 +43,15 @@
     <p>I study data science and economics at Cornell. Next stop: the World Bank in Washington, DC, summer 2027.</p>
     <p class="go"><a href="#projects">See my projects</a> <a href="mailto:jm2876@cornell.edu">Email me</a></p>
   </div>
-  <div class="art">
-    <canvas class="pattern" aria-hidden="true"></canvas>
-    <img src="assets/headshot-web.jpg" width="1000" height="1188" alt="Jean D'Amour Maniragaba">
+  <div class="lab">
+    <p><b>A neural network is learning to draw me, live in your browser.</b> <span id="stat">Getting ready</span></p>
+    <div class="knobs">
+      <div class="sizes" role="group" aria-label="Neurons per layer"><span>Neurons per layer</span>
+        <button aria-pressed="false" data-n="4">4</button><button aria-pressed="false" data-n="16">16</button><button aria-pressed="true" data-n="48">48</button>
+      </div>
+      <button id="again">Start again</button>
+      <button id="photo" aria-pressed="false">Show the photo</button>
+    </div>
   </div>
 </section>
 
@@ -147,7 +159,7 @@
 
 <section id="community">
   <h2>Community</h2>
-  <ul class="rows">
+  <ul class="blocks">
     <li>
       <div><h3>Empower Them</h3><p class="when">Founder, since Mar 2025</p></div>
       <div><p>A 20-person team helping women in Rwanda run small businesses. Household income rose 15%. Funded by a $10,000 Davis Projects for Peace grant, the only one awarded at Cornell.</p></div>
@@ -174,7 +186,7 @@
     <div>
       <h3>What I work with</h3>
       <dl>
-        <dt>AI</dt><dd>Predictive modeling, NLP, TensorFlow</dd>
+        <dt>AI</dt><dd>Machine learning, predictive modeling, NLP, TensorFlow</dd>
         <dt>Data</dt><dd>SQL, Python, Pandas, NumPy, Tableau, Excel, ETL</dd>
         <dt>Statistics</dt><dd>R, Stata, panel data, A/B testing</dd>
         <dt>Engineering</dt><dd>React, Node.js, PostgreSQL, Docker, Google Cloud, AWS</dd>
@@ -192,10 +204,8 @@
 
 </main>
 
-<canvas class="pattern strip" aria-hidden="true"></canvas>
 <footer>
   <span>© 2026 Jean D'Amour Maniragaba</span>
-  <span>The pattern is based on imigongo, a painting tradition from Rwanda.</span>
 </footer>
 
 <script src="script.js"></script>
